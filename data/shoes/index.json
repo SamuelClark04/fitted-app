@@ -1,0 +1,604 @@
+[
+{
+"id": "timb6",
+"name": "Timberland 6-inch boot",
+"group": "Boots",
+"high": 0.721,
+"open": false,
+"main": "#a93838"
+},
+{
+"id": "nellie",
+"name": "Timberland Nellie",
+"group": "Boots",
+"high": 0.536,
+"open": false,
+"main": "#cc5a34"
+},
+{
+"id": "stormbuck",
+"name": "Timberland chukka",
+"group": "Boots",
+"high": 0.377,
+"open": false,
+"main": "#70583a"
+},
+{
+"id": "martin",
+"name": "Lace-up wedge boot",
+"group": "Boots",
+"high": 0.692,
+"open": false,
+"main": "#383934"
+},
+{
+"id": "bootie",
+"name": "Tory Burch ankle boot",
+"group": "Boots",
+"high": 0.72,
+"open": false,
+"main": "#aa7027"
+},
+{
+"id": "ugg",
+"name": "UGG Classic Tall",
+"group": "Boots",
+"high": 1.142,
+"open": false,
+"main": "#866c48"
+},
+{
+"id": "mini",
+"name": "Short UGG",
+"group": "Boots",
+"high": 0.767,
+"open": false,
+"main": "#866c48"
+},
+{
+"id": "riding",
+"name": "Tory Burch riding boot",
+"group": "Boots",
+"high": 1.076,
+"open": false,
+"main": "#564138"
+},
+{
+"id": "topten",
+"name": "Adidas Top Ten Hi",
+"group": "Sneakers",
+"high": 0.562,
+"open": false,
+"main": "#b1373b"
+},
+{
+"id": "drose",
+"name": "Adidas D Rose 4.5",
+"group": "Sneakers",
+"high": 0.56,
+"open": false,
+"main": "#49474c"
+},
+{
+"id": "kamikaze",
+"name": "Reebok Kamikaze",
+"group": "Sneakers",
+"high": 0.648,
+"open": false,
+"main": "#e8ebe9"
+},
+{
+"id": "superstar",
+"name": "Adidas Superstar",
+"group": "Sneakers",
+"high": 0.4,
+"open": false,
+"main": "#408078"
+},
+{
+"id": "samba",
+"name": "Adidas Samba",
+"group": "Sneakers",
+"high": 0.378,
+"open": false,
+"main": "#56473a"
+},
+{
+"id": "reebok",
+"name": "Reebok Classic",
+"group": "Sneakers",
+"high": 0.403,
+"open": false,
+"main": "#e4e8e4"
+},
+{
+"id": "zx700",
+"name": "Adidas ZX 700",
+"group": "Sneakers",
+"high": 0.451,
+"open": false,
+"main": "#523f3f"
+},
+{
+"id": "boost",
+"name": "Adidas running shoe",
+"group": "Sneakers",
+"high": 0.405,
+"open": false,
+"main": "#304232"
+},
+{
+"id": "striper",
+"name": "Plain white sneaker",
+"group": "Sneakers",
+"high": 0.354,
+"open": false,
+"main": "#dee4df"
+},
+{
+"id": "wingtip",
+"name": "Wingtip",
+"group": "Dress shoes",
+"high": 0.363,
+"open": false,
+"main": "#51403c"
+},
+{
+"id": "loafer",
+"name": "Penny loafer",
+"group": "Dress shoes",
+"high": 0.349,
+"open": false,
+"main": "#9da097"
+},
+{
+"id": "slide",
+"name": "Adidas slides",
+"group": "Slides",
+"high": 0.287,
+"open": true,
+"main": "#e8ebe9"
+},
+{
+"id": "pump",
+"name": "High heel pump",
+"group": "Heels",
+"high": 0.713,
+"open": false,
+"main": "#2b2b2d",
+"heel": 0.4
+},
+{
+"id": "aj1",
+"name": "Air Jordan 1",
+"group": "Sneakers",
+"high": 0.495,
+"open": false,
+"main": "#80121f"
+},
+{
+"id": "aj4",
+"name": "Air Jordan 4",
+"group": "Sneakers",
+"high": 0.582,
+"open": false,
+"main": "#d8d6de"
+},
+{
+"id": "aj5",
+"name": "Air Jordan 5",
+"group": "Sneakers",
+"high": 0.641,
+"open": false,
+"main": "#a9a8ab"
+},
+{
+"id": "triplet",
+"name": "UGG with three buttons",
+"group": "Boots",
+"high": 1.254,
+"open": false,
+"main": "#242728"
+},
+{
+"id": "bailey",
+"name": "UGG with a button",
+"group": "Boots",
+"high": 0.841,
+"open": false,
+"main": "#191e22"
+},
+{
+"id": "bow",
+"name": "UGG with bows",
+"group": "Boots",
+"high": 0.812,
+"open": false,
+"main": "#16191a"
+},
+{
+"id": "cambridge",
+"name": "UGG knit boot",
+"group": "Boots",
+"high": 0.748,
+"open": false,
+"main": "#1a1c19"
+},
+{
+"id": "jena",
+"name": "Lace-up combat boot",
+"group": "Boots",
+"high": 0.871,
+"open": false,
+"main": "#423e3b"
+},
+{
+"id": "rayna",
+"name": "Wedge ankle boot",
+"group": "Boots",
+"high": 0.832,
+"open": false,
+"main": "#4d3a34"
+},
+{
+"id": "hiker",
+"name": "Lace-up hiking boot",
+"group": "Boots",
+"high": 0.753,
+"open": false,
+"main": "#221f1c"
+},
+{
+"id": "betty",
+"name": "Boat chukka",
+"group": "Boots",
+"high": 0.454,
+"open": false,
+"main": "#3a4249"
+},
+{
+"id": "teva",
+"name": "Flat ankle boot",
+"group": "Boots",
+"high": 0.658,
+"open": false,
+"main": "#515050"
+},
+{
+"id": "colton",
+"name": "Desert boot",
+"group": "Boots",
+"high": 0.485,
+"open": false,
+"main": "#453f34"
+},
+{
+"id": "bantu",
+"name": "Moc-toe boot",
+"group": "Boots",
+"high": 0.531,
+"open": false,
+"main": "#3a3b3a"
+},
+{
+"id": "enforcer",
+"name": "Mid top with strap",
+"group": "Sneakers",
+"high": 0.556,
+"open": false,
+"main": "#527cc8"
+},
+{
+"id": "pumpomni",
+"name": "Reebok Pump",
+"group": "Sneakers",
+"high": 0.571,
+"open": false,
+"main": "#1c1e1d"
+},
+{
+"id": "courtmid",
+"name": "Court high top",
+"group": "Sneakers",
+"high": 0.559,
+"open": false,
+"main": "#0b0b0b"
+},
+{
+"id": "primemid",
+"name": "Padded high top",
+"group": "Sneakers",
+"high": 0.523,
+"open": false,
+"main": "#824240"
+},
+{
+"id": "primelow",
+"name": "Low canvas sneaker",
+"group": "Sneakers",
+"high": 0.41,
+"open": false,
+"main": "#a2d5e2"
+},
+{
+"id": "breakpoint",
+"name": "Canvas high top",
+"group": "Sneakers",
+"high": 0.571,
+"open": false,
+"main": "#a971b5"
+},
+{
+"id": "freestyle",
+"name": "Reebok Freestyle high",
+"group": "Sneakers",
+"high": 0.54,
+"open": false,
+"main": "#e3e6e3"
+},
+{
+"id": "fsmini",
+"name": "Slim high top",
+"group": "Sneakers",
+"high": 0.496,
+"open": false,
+"main": "#3d3f3d"
+},
+{
+"id": "newport",
+"name": "Low leather tennis shoe",
+"group": "Sneakers",
+"high": 0.423,
+"open": false,
+"main": "#e5eae3"
+},
+{
+"id": "dibello",
+"name": "High top with straps",
+"group": "Sneakers",
+"high": 0.591,
+"open": false,
+"main": "#111a16"
+},
+{
+"id": "gl6000",
+"name": "Reebok GL 6000",
+"group": "Sneakers",
+"high": 0.438,
+"open": false,
+"main": "#1c1e1d"
+},
+{
+"id": "jogger",
+"name": "Retro runner",
+"group": "Sneakers",
+"high": 0.404,
+"open": false,
+"main": "#dde2dc"
+},
+{
+"id": "legacy",
+"name": "Fold-over high top",
+"group": "Sneakers",
+"high": 0.723,
+"open": false,
+"main": "#3c434e"
+},
+{
+"id": "attitude",
+"name": "Adidas Court Attitude",
+"group": "Sneakers",
+"high": 0.604,
+"open": false,
+"main": "#120809"
+},
+{
+"id": "fywalt",
+"name": "Chunky high top",
+"group": "Sneakers",
+"high": 0.575,
+"open": false,
+"main": "#cacfd7"
+},
+{
+"id": "fywdiv",
+"name": "Adidas FYW Division",
+"group": "Sneakers",
+"high": 0.569,
+"open": false,
+"main": "#222327"
+},
+{
+"id": "tzx",
+"name": "Adidas TZX runner",
+"group": "Sneakers",
+"high": 0.498,
+"open": false,
+"main": "#0c0d0d"
+},
+{
+"id": "pheehan",
+"name": "Running shoe",
+"group": "Sneakers",
+"high": 0.432,
+"open": false,
+"main": "#1d1f1c"
+},
+{
+"id": "grandprix",
+"name": "Adidas Grand Prix",
+"group": "Sneakers",
+"high": 0.423,
+"open": false,
+"main": "#455265"
+},
+{
+"id": "crazy8",
+"name": "Adidas Crazy 8",
+"group": "Sneakers",
+"high": 0.7,
+"open": false,
+"main": "#a9abb1"
+},
+{
+"id": "shadow",
+"name": "Basketball high top",
+"group": "Sneakers",
+"high": 0.577,
+"open": false,
+"main": "#e2e6e1"
+},
+{
+"id": "englewood",
+"name": "Adidas D Rose Englewood",
+"group": "Sneakers",
+"high": 0.438,
+"open": false,
+"main": "#676c77"
+},
+{
+"id": "rose773",
+"name": "Adidas D Rose 773",
+"group": "Sneakers",
+"high": 0.578,
+"open": false,
+"main": "#453b3a"
+},
+{
+"id": "trochilus",
+"name": "Knit runner",
+"group": "Sneakers",
+"high": 0.443,
+"open": false,
+"main": "#242c1f"
+},
+{
+"id": "terrex",
+"name": "Trail shoe",
+"group": "Sneakers",
+"high": 0.503,
+"open": false,
+"main": "#131413"
+},
+{
+"id": "bahama",
+"name": "Low canvas deck shoe",
+"group": "Sneakers",
+"high": 0.334,
+"open": false,
+"main": "#dadee1"
+},
+{
+"id": "ghost",
+"name": "Brooks Ghost runner",
+"group": "Sneakers",
+"high": 0.411,
+"open": false,
+"main": "#592e03"
+},
+{
+"id": "gel",
+"name": "Asics Gel",
+"group": "Sneakers",
+"high": 0.438,
+"open": false,
+"main": "#dce0d6"
+},
+{
+"id": "amberlight",
+"name": "High top with ankle strap",
+"group": "Sneakers",
+"high": 0.732,
+"open": false,
+"main": "#47546b"
+},
+{
+"id": "crocs",
+"name": "Canvas loafer",
+"group": "Sneakers",
+"high": 0.348,
+"open": false,
+"main": "#6b6955"
+},
+{
+"id": "largo",
+"name": "Slip-on",
+"group": "Sneakers",
+"high": 0.303,
+"open": false,
+"main": "#7d6b53"
+},
+{
+"id": "oxford",
+"name": "Plain oxford",
+"group": "Dress shoes",
+"high": 0.422,
+"open": false,
+"main": "#473a2b"
+},
+{
+"id": "tassel",
+"name": "Tassel loafer",
+"group": "Dress shoes",
+"high": 0.315,
+"open": false,
+"main": "#464943"
+},
+{
+"id": "venetian",
+"name": "Plain loafer",
+"group": "Dress shoes",
+"high": 0.361,
+"open": false,
+"main": "#42423f"
+},
+{
+"id": "boat",
+"name": "Boat shoe",
+"group": "Dress shoes",
+"high": 0.315,
+"open": false,
+"main": "#383a37"
+},
+{
+"id": "flats",
+"name": "Ballet flat",
+"group": "Dress shoes",
+"high": 0.284,
+"open": true,
+"main": "#3f413e"
+},
+{
+"id": "clog",
+"name": "Clog",
+"group": "Slides",
+"high": 0.435,
+"open": true,
+"main": "#6489cd"
+},
+{
+"id": "flipflop",
+"name": "Flip-flops",
+"group": "Slides",
+"high": 0.214,
+"open": true,
+"main": "#141518"
+},
+{
+"id": "thong",
+"name": "Flat sandal",
+"group": "Slides",
+"high": 0.329,
+"open": true,
+"main": "#a57f44"
+},
+{
+"id": "block",
+"name": "Block heel pump",
+"group": "Heels",
+"high": 0.48,
+"open": true,
+"heel": 0.22,
+"main": "#9b3a6a"
+}
+]
